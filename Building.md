@@ -27,7 +27,7 @@ brew install git
 ```
 
 ### 5. Uninstall homebrew versions of rustup/cargo
-If you do not already have [homebrew](https://brew.sh/) installed, skip this step.
+If you did not already have [homebrew](https://brew.sh/) installed, skip this step.
 ```
 brew remove rust rustup-init
 ```
