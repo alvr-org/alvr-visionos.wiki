@@ -93,7 +93,7 @@ On your computer, in Xcode, the headset should now appear under **Discovered**. 
 
 ### Build and run the application
 
-Exit out of the **Run Destinations** window. In the main Xcode window, select the newly-paired Vision Pro, then click the **Run and Debug* button. The first run may take a very, very long time, so be patient.
+Exit out of the **Run Destinations** window. In the main Xcode window, select the newly-paired Vision Pro, then click the **Run and Debug** button. The first run may take a very, very long time, so be patient.
 
 <img width="328" alt="alvr-step8" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/57b6d2de-ba82-4452-83b5-3b51e60845a3">
 <img width="774" alt="alvr-step9" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/d5de0a10-9809-4b26-b13c-58a8e9b8dcb3">
