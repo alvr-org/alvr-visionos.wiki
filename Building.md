@@ -86,9 +86,17 @@ On your computer, in Xcode, the headset should now appear under **Discovered**. 
 
 <img width="863" alt="alvr-step7" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/4f4e60d9-0009-4cb5-9c4a-ca5ec3e042ff">
 
+### Build and run the application
+
 Exit out of the **Run Destinations** window. In the main Xcode window, select the newly-paired Vision Pro, then click the **Run and Debug* button. The first run may take a very, very long time, so be patient.
 
 <img width="328" alt="alvr-step8" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/57b6d2de-ba82-4452-83b5-3b51e60845a3">
 <img width="774" alt="alvr-step9" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/d5de0a10-9809-4b26-b13c-58a8e9b8dcb3">
+
+At the bottom of the Xcode window, look for the **application log** and Cmd+F for "hostname" to find the hostname.
+
+### Connect to your PC
+
+Ensure that your PC is running the [latest ALVR nightly](https://github.com/alvr-org/ALVR-nightly/releases) (v21). Add the hostname and IP address from the previous step to ALVR manually. The visionOS ALVR client should now connect to the PC automatically, as long as SteamVR is open.
 
 </details>
