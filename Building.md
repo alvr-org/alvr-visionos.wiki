@@ -12,8 +12,10 @@ Install Xcode or Xcode Beta from [developer.apple.com/xcode](https://developer.a
 
 After Xcode is installed, install the Xcode command line tools by opening Terminal.app and then running:
 ```
+sudo xcode-select -s /Applications/Xcode.app
 xcode-select --install
 ```
+(You may need to adjust `/Applications/Xcode.app` in the first command to the location of your Xcode install, if you are using a Beta or have installed it elsewhere)
 
 ### 3. Install homebrew
 In Terminal.app, install [homebrew](https://brew.sh/) using the instructions at [https://brew.sh](https://brew.sh/)
