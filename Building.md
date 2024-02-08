@@ -32,6 +32,14 @@ brew remove rust rustup-init
 
 ### 6. Install rustup
 In Terminal.app, run the curl command from https://rustup.rs/
+
+### 7. Ensure rustup is up-to-date
+In Terminal.app, run:
+```
+rustup update
+rustup self update
+```
+
 </details>
 
 ## Build visionOS client
@@ -48,7 +56,7 @@ cd alvr-visionos
 ### Build ALVR
 In the same terminal, run `zsh build_and_repack.sh` to build the ALVR client library framework.
 
-### Build visionOS client in Xcode
+### Prepare Xcode for building and debugging
 Open `ALVRClient.xcodeproj` in Finder, or open it directly with `Xcode.app` > `File` > `Open...`. Then, click on the **Project Navigator** icon:
 
 <img width="265" alt="alvr-step1" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/4bf17726-7c97-45d4-8b88-f6274898326b">
@@ -57,10 +65,30 @@ Next, click on the **ALVR Client* project, then click on **Signing and Capabilit
 
 <img width="1202" alt="alvr-step2" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/832437f6-979f-4d08-8fbd-d395bb353bbc">
 
-At the top of the window, click on the **current device**, then click on **Manage Run Destinations**.
+At the top of the window, click on the **current device**, then click on **Manage Run Destinations**. Leave this window open for the next step.
 
 <img width="341" alt="alvr-step3" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/8e554161-1eec-4c77-8f71-02a9e0678ef5">
 
-WIP WIP WIP, still writing this part
+### Connecting your Apple Vision Pro to Xcode
+
+Ensure that your Apple Vision Pro and computer are on **the same network**, and that **Bluetooth** is enabled on both. 
+
+On your Apple Vision Pro, go to `Settings` > `Privacy & Security` and enable **Developer Mode**.
+
+![alvr-step6](https://github.com/alvr-org/alvr-visionos/assets/1224096/8f311e14-a9ca-4870-be49-ef4b89d6925b)
+
+On your Apple Vision Pro, go to `Settings` > `General` > `Remote Devices`. Leave this window open for the next step.
+
+![alvr-step4](https://github.com/alvr-org/alvr-visionos/assets/1224096/4259c6e8-d949-40a9-b86b-046810900324)
+![alvr-step5](https://github.com/alvr-org/alvr-visionos/assets/1224096/0ad55542-90f2-40cd-86da-9ba4b1668c74)
+
+On your computer, in Xcode, the headset should now appear under **Discovered**. Click **Pair** and proceed with the pairing process.
+
+<img width="863" alt="alvr-step7" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/4f4e60d9-0009-4cb5-9c4a-ca5ec3e042ff">
+
+Exit out of the **Run Destinations** window. In the main Xcode window, select the newly-paired Vision Pro, then click the **Run and Debug* button. The first run may take a very, very long time, so be patient.
+
+<img width="328" alt="alvr-step8" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/57b6d2de-ba82-4452-83b5-3b51e60845a3">
+<img width="774" alt="alvr-step9" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/d5de0a10-9809-4b26-b13c-58a8e9b8dcb3">
 
 </details>
