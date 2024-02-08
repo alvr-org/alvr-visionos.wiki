@@ -93,7 +93,10 @@ Exit out of the **Run Destinations** window. In the main Xcode window, select th
 <img width="328" alt="alvr-step8" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/57b6d2de-ba82-4452-83b5-3b51e60845a3">
 <img width="774" alt="alvr-step9" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/d5de0a10-9809-4b26-b13c-58a8e9b8dcb3">
 
+### Finding the hostname and IP
 At the bottom of the Xcode window, look for the **application log** and Cmd+F for "hostname" to find the hostname.
+
+<img width="990" alt="alvr-step10" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/2116e7a4-14a4-4ef9-b086-a0fbbf01f44f">
 
 ### Connect to your PC
 
