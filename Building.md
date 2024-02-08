@@ -40,6 +40,11 @@ rustup update
 rustup self update
 ```
 
+### 8. Ensure macOS and visionOS SDKs are installed
+Open Xcode. If it is the first launch, install the macOS and visionOS SDKs as prompted. Otherwise, go to `Xcode` > `Settings...`, then click on the **Platforms** tab and install both macOS and visionOS SDKs.
+
+<img width="833" alt="xcode_platforms" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/7bb8d808-93d6-4fba-b294-bb123a945098">
+
 </details>
 
 ## Build visionOS client
