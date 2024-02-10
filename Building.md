@@ -110,3 +110,32 @@ At the bottom of the Xcode window, look for the **application log** and Cmd+F fo
 Ensure that your PC is running the [latest ALVR nightly](https://github.com/alvr-org/ALVR-nightly/releases) (v21). Add the hostname and IP address from the previous step to ALVR manually. The visionOS ALVR client should now connect to the PC automatically, as long as SteamVR is open.
 
 </details>
+
+## Common Issues
+<details>
+<summary>
+<h3>"failed to run custom build command for coreaudio-sys" when building ALVR</h3>
+</summary>
+
+Make sure Xcode is installed at `/Applications/Xcode.app`, and then run `sudo xcode-select --switch /Applications/Xcode.app`.
+
+</details>
+
+<details>
+<summary>
+<h3>"There is no XCFramework found at..." in Xcode</h3>
+</summary>
+
+Make sure the ALVR framework is is built successfully (by running the `build_and_repack.sh` script), then select Product -> Clean Build Folder in Xcode, and then build the client again.
+
+</details>
+
+
+<details>
+<summary>
+<h3>"Trusted client is incompatible" log message</h3>
+</summary>
+
+The ALVR server/PC version must match the client. You can download a current nightly build [here](https://github.com/alvr-org/ALVR-nightly/releases).
+
+</details>
