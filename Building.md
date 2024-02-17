@@ -80,10 +80,6 @@ At the top of the window, click on the **current device**, then click on **Manag
 
 Ensure that your Apple Vision Pro and computer are on **the same network**, and that **Bluetooth** is enabled on both. 
 
-On your Apple Vision Pro, go to `Settings` > `Privacy & Security` and enable **Developer Mode**.
-
-![alvr-step6](https://github.com/alvr-org/alvr-visionos/assets/1224096/8f311e14-a9ca-4870-be49-ef4b89d6925b)
-
 On your Apple Vision Pro, go to `Settings` > `General` > `Remote Devices`. Leave this window open for the next step.
 
 ![alvr-step4](https://github.com/alvr-org/alvr-visionos/assets/1224096/4259c6e8-d949-40a9-b86b-046810900324)
@@ -92,6 +88,10 @@ On your Apple Vision Pro, go to `Settings` > `General` > `Remote Devices`. Leave
 On your computer, in Xcode, the headset should now appear under **Discovered**. Click **Pair** and proceed with the pairing process.
 
 <img width="863" alt="alvr-step7" src="https://github.com/alvr-org/alvr-visionos/assets/1224096/4f4e60d9-0009-4cb5-9c4a-ca5ec3e042ff">
+
+On your Apple Vision Pro, go to `Settings` > `Privacy & Security` and enable **Developer Mode**.
+
+![alvr-step6](https://github.com/alvr-org/alvr-visionos/assets/1224096/8f311e14-a9ca-4870-be49-ef4b89d6925b)
 
 ### Build and run the application
 
