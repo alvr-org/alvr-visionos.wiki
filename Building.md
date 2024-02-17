@@ -163,6 +163,7 @@ Make sure the ALVR framework is is built successfully (by running the `build_and
 </details>
 
 
+<details>
 <summary>
 <h3>The app identifier "com.worthdoingbadly.ALVRClient" cannot be registered to your development team</h3>
 </summary>
