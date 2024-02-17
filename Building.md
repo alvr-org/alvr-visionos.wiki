@@ -117,8 +117,10 @@ Ensure that your PC is running the [latest ALVR nightly](https://github.com/alvr
 <details>
 <summary>Click to show instructions</summary>
 
+### Before we start...
 In general, you can always delete the `alvr-visionos` directory and start from scratch if you are having trouble. Additionally, you may want to re-read the building instructions from time to time, since they can sometimes change and improve as the project develops. That aside, the general updating workflow is as follows:
 
+### Pulling the latest changes
 In Terminal.app, change directory to the `alvr-visionos` folder and pull the latest changes:
 ```
 cd alvr-visionos
@@ -131,12 +133,14 @@ git stash
 ```
 You may have to re-do the steps in **Prepare Xcode for building and debugging** as a result of running `git stash`.
 
+### Rebuild the ALVR library
 Continuing in Terminal.app, re-build the ALVR library:
 ```
 zsh build_and_repack.sh
 ```
 
-Finally, rebuild the client in XCode following the steps in **Build and run the application** from above.
+### Rebuild the Xcode project
+Finally, rebuild the client in Xcode following the steps in **Build and run the application** from above.
 </details>
 
 ## Common Issues
