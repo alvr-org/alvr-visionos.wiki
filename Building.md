@@ -163,6 +163,15 @@ Make sure the ALVR framework is is built successfully (by running the `build_and
 </details>
 
 
+<summary>
+<h3>The app identifier "com.worthdoingbadly.ALVRClient" cannot be registered to your development team</h3>
+</summary>
+
+Use a device-specific Development provisioning profile instead of a Distribution provisioning profile, or change the `com.worthdoingbadly.` prefix to your own registered bundle identifier prefix.
+
+</details>
+
+
 <details>
 <summary>
 <h3>"Trusted client is incompatible" log message</h3>
