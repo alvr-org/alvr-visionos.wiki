@@ -146,7 +146,7 @@ Finally, rebuild the client in Xcode following the steps in **Build and run the 
 ## Common Issues
 <details>
 <summary>
-<h3>"failed to run custom build command for coreaudio-sys" when building ALVR</h3>
+<h4>"failed to run custom build command for coreaudio-sys" when building ALVR</h4>
 </summary>
 
 Make sure Xcode is installed at `/Applications/Xcode.app`, and then run `sudo xcode-select --switch /Applications/Xcode.app`.
@@ -155,7 +155,7 @@ Make sure Xcode is installed at `/Applications/Xcode.app`, and then run `sudo xc
 
 <details>
 <summary>
-<h3>"There is no XCFramework found at..." in Xcode</h3>
+<h4>"There is no XCFramework found at..." in Xcode</h4>
 </summary>
 
 Make sure the ALVR framework is is built successfully (by running the `build_and_repack.sh` script), then select Product -> Clean Build Folder in Xcode, and then build the client again.
@@ -165,7 +165,7 @@ Make sure the ALVR framework is is built successfully (by running the `build_and
 
 <details>
 <summary>
-<h3>The app identifier "com.worthdoingbadly.ALVRClient" cannot be registered to your development team</h3>
+<h4>The app identifier "com.worthdoingbadly.ALVRClient" cannot be registered to your development team</h4>
 </summary>
 
 Use a device-specific Development provisioning profile instead of a Distribution provisioning profile, or change the `com.worthdoingbadly.` prefix to your own registered bundle identifier prefix.
@@ -175,17 +175,16 @@ Use a device-specific Development provisioning profile instead of a Distribution
 
 <details>
 <summary>
-<h3>"Trusted client is incompatible" log message</h3>
+<h4>"Trusted client is incompatible" log message</h4>
 </summary>
 
 The ALVR server/PC version must match the client. You can download a current nightly build [here](https://github.com/alvr-org/ALVR-nightly/releases).
 
 </details>
 
-
 <details>
 <summary>
-<h3>Client never connects</h3>
+<h4>Client never connects</h4>
 </summary>
 
 Ensure you have the Local Network permission enabled in the Settings app, under Apps -> ALVRClient.
